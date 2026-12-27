@@ -410,6 +410,20 @@ button { font: inherit; color: inherit; }
 .projects__row .icon-btn span { max-width: 100%; overflow-wrap: break-word; }
 #win-projects .btn-back { margin-top: 28px; }
 
+/* ---------- Certifications (placeholder design; off until it's switched on in script.js) ---------- */
+.icon-btn[hidden] { display: none; }
+#win-certs .centered { padding-top: 100px; }
+.certs__list {
+  margin-top: 40px;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+.cert { width: 170px; }
+.cert__info { font-size: 11px; opacity: .8; }
+#win-certs .btn-back { margin-top: 28px; }
+
 /* ---------- Small windows / dialog ---------- */
 .window--small .centered,
 .window--dialog .centered {

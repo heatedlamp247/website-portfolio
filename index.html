@@ -13,7 +13,7 @@
   <!-- Font: Sora (the whole site, including the "Jared" title).
        To add a font, add "&family=Font+Name" to this ONE link; don't replace it. -->
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <!-- Background video for the song that's playing (set from SONGS in script.js) -->
@@ -76,6 +76,11 @@
           <button class="icon-btn" data-open="win-resume">
             <img src="assets/icons/icon-resume.svg" width="51.4127" height="63.8768" alt="">
             <span>Resume</span>
+          </button>
+          <!-- Off until CERTIFICATIONS.live is true in script.js. TODO: its own icon -->
+          <button class="icon-btn" id="btn-certs" data-open="win-certs" hidden>
+            <img src="assets/icons/icon-folder.svg" width="69" height="58.65" alt="">
+            <span>Certifications</span>
           </button>
         </nav>
       </div>
@@ -145,6 +150,23 @@
         <div class="icon-row icon-row--small projects__row" id="projects-long"></div>
         <h3 class="h3 projects__heading">Short-Term Projects</h3>
         <div class="icon-row icon-row--small projects__row" id="projects-short"></div>
+        <button class="btn-back window__back">
+          <img src="assets/icons/icon-back.svg" width="24" height="24" alt="">
+          <span>Back</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Certifications (placeholder design). Off until CERTIFICATIONS.live is true in script.js -->
+    <section class="window" id="win-certs" aria-labelledby="certs-title" hidden>
+      <header class="window__bar">
+        <span class="window__title">Certifications</span>
+      </header>
+      <div class="window__body centered">
+        <h2 class="h1" id="certs-title" data-typewriter>Certifications</h2>
+        <p class="h3" id="certs-status" aria-live="polite">Loading…</p>
+        <!-- Filled in by fillCerts in script.js -->
+        <div class="icon-row certs__list" id="certs-list"></div>
         <button class="btn-back window__back">
           <img src="assets/icons/icon-back.svg" width="24" height="24" alt="">
           <span>Back</span>
@@ -228,5 +250,5 @@
     </div>
     <audio id="audio" preload="metadata"></audio>
   </aside>
-  <script src="script.js?v=5"></script></body>
+  <script src="script.js?v=6"></script></body>
 </html>

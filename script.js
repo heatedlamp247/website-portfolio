@@ -21,6 +21,16 @@ const PROJECTS = {
 };
 function project(name, url) { return { name, url }; }
 
+// Certifications window. It's switched off until it's designed: visitors get no
+// icon, the #win-certs link does nothing, and nothing is downloaded.
+// To preview it on this PC only: py serve.py, then http://localhost:8000/?certs
+// To launch it: change `live` to true.
+// The list updates itself from Credly (see the Certifications- repo).
+const CERTIFICATIONS = {
+  live: false,
+  data: "https://raw.githubusercontent.com/heatedlamp247/Certifications-/main/certs.json",
+};
+
 // Put audio files in assets/music/ and list them here. Optional per song:
 //   art:   album cover image (put it in assets/covers/), shown in the grey box.
 //          Without one, the box shows the song's number.
@@ -212,6 +222,57 @@ function fillProjects(row, projects) {
 }
 fillProjects(document.getElementById("projects-long"), PROJECTS.longTerm);
 fillProjects(document.getElementById("projects-short"), PROJECTS.shortTerm);
+
+// ---------- Certifications ----------
+const certsOn = CERTIFICATIONS.live ||
+  (location.hostname === "localhost" && new URLSearchParams(location.search).has("certs"));
+
+// Each cert has: id, name, issuer, issued ("2026-09-04"), expires (or null), summary, image, url
+function fillCerts(list, certs) {
+  list.replaceChildren(...certs.map((cert) => {
+    const a = document.createElement("a");
+    a.className = "icon-btn cert";
+    a.href = cert.url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    const img = document.createElement("img");
+    img.src = cert.image;
+    img.width = img.height = 100;
+    img.alt = "";
+    const name = document.createElement("span");
+    name.className = "cert__name";
+    name.textContent = cert.name;
+    const info = document.createElement("span");
+    info.className = "cert__info";
+    // Noon, so the time zone can't push it into the wrong month
+    const issued = new Date(`${cert.issued}T12:00:00`).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    info.textContent = `${cert.issuer} · ${issued}`;
+    a.append(img, name, info);
+    return a;
+  }));
+}
+
+async function loadCerts() {
+  const status = document.getElementById("certs-status");
+  try {
+    const res = await fetch(CERTIFICATIONS.data);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    fillCerts(document.getElementById("certs-list"), await res.json());
+    status.textContent = "";
+  } catch (err) {
+    console.error("Couldn't load certifications:", err);
+    status.textContent = "Couldn't load certifications right now.";
+  }
+}
+
+if (certsOn) {
+  document.getElementById("btn-certs").hidden = false;
+  loadCerts();
+} else {
+  // Off: take it out of the page completely, so no link can open it
+  document.getElementById("btn-certs").remove();
+  document.getElementById("win-certs").remove();
+}
 
 // ---------- Window manager ----------
 let topZ = 10;

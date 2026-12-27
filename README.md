@@ -7,6 +7,7 @@
 [![Website](https://img.shields.io/badge/Website-Visit-E8102F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jareds-portfolio-website.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaredoo-0A66C2?style=for-the-badge&logoColor=white&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTUgMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzek05IDloMy44djEuN2MuNi0xIDEuOS0yIDMuOS0yIDQgMCA0LjggMi42IDQuOCA2VjIxaC00di01LjZjMC0xLjQgMC0zLjEtMS45LTMuMVMxMyAxMy44IDEzIDE1LjMwMFYyMUg5eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/jaredoo/)
 [![Instagram](https://img.shields.io/badge/Instagram-jaredo__o-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jaredo__o/)
+[![Certifications](https://img.shields.io/badge/Certifications-View-2EA44F?style=for-the-badge)](#-certifications)
 
 </div>
 
@@ -84,6 +85,14 @@ Then open **http://localhost:8000**. To test on a phone on the same Wi-Fi, use `
 | 🗃️ | **[Samba File Share](https://github.com/heatedlamp247/Samba-file-share)** | Sharing files between Ubuntu Server and a Windows client on an internal network, with edits syncing both ways | Ubuntu Server · Samba · SSH · VirtualBox |
 | 🌐 | **[Portfolio Website](https://github.com/heatedlamp247/heatedlamp247)** | (This repo) A personal portfolio site with a music player | HTML · CSS · JavaScript |
 | 🖥️ | **[Sunshine Display](https://github.com/heatedlamp247/sunshine-display)** | Self Hosting PC streaming platform |PowerShell |
+
+---
+
+## 📜 Certifications
+
+See each certification I've earned, with a link to verify it on Credly:
+
+**[➡️ View & verify my certifications](https://github.com/heatedlamp247/Certifications-)**
 
 ---
 
