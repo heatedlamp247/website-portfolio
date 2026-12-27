@@ -11,7 +11,7 @@ const CONTACTS = {
 // add-project.ps1 and remove-project.ps1 edit these lists for you (keep one project per line).
 const PROJECTS = {
   longTerm: [
-    project("Website Portfolio", "https://github.com/heatedlamp247/heatedlamp247"),
+    project("Website Portfolio", "https://github.com/heatedlamp247/website-portfolio"),
   ],
   shortTerm: [
     project("Active Directory", "https://github.com/heatedlamp247/activedir"),
@@ -25,10 +25,10 @@ function project(name, url) { return { name, url }; }
 // icon, the #win-certs link does nothing, and nothing is downloaded.
 // To preview it on this PC only: py serve.py, then http://localhost:8000/?certs
 // To launch it: change `live` to true.
-// The list updates itself from Credly (see the Certifications- repo).
+// The list updates itself from Credly (see the Certifications repo).
 const CERTIFICATIONS = {
   live: false,
-  data: "https://raw.githubusercontent.com/heatedlamp247/Certifications-/main/certs.json",
+  data: "https://raw.githubusercontent.com/heatedlamp247/Certifications/main/certs.json",
 };
 
 // Put audio files in assets/music/ and list them here. Optional per song:
