@@ -7,7 +7,7 @@
 [![Website](https://img.shields.io/badge/Website-Visit-E8102F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jareds-portfolio-website.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaredoo-0A66C2?style=for-the-badge&logoColor=white&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTUgMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzek05IDloMy44djEuN2MuNi0xIDEuOS0yIDMuOS0yIDQgMCA0LjggMi42IDQuOCA2VjIxaC00di01LjZjMC0xLjQgMC0zLjEtMS45LTMuMVMxMyAxMy44IDEzIDE1LjMwMFYyMUg5eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/jaredoo/)
 [![Instagram](https://img.shields.io/badge/Instagram-jaredo__o-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jaredo__o/)
-[![Certifications](https://img.shields.io/badge/Certifications-View-2EA44F?style=for-the-badge)](#-certifications)
+[![Certifications](https://img.shields.io/badge/Certifications-View-166534?style=for-the-badge&logo=credly&logoColor=white&logoSize=auto)](#-certifications)
 
 </div>
 
@@ -91,6 +91,8 @@ Then open **http://localhost:8000**. To test on a phone on the same Wi-Fi, use `
 ## 📜 Certifications
 
 See each certification I've earned, with a link to verify it on Credly:
+
+[![My certification badges](https://raw.githubusercontent.com/heatedlamp247/Certifications-/main/certs.svg)](https://github.com/heatedlamp247/Certifications-)
 
 **[➡️ View & verify my certifications](https://github.com/heatedlamp247/Certifications-)**
 
