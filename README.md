@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://jareds-portfolio-website.vercel.app/"><picture><source media="(max-width: 600px)" srcset=".github/readme/header-mobile.svg"><img src=".github/readme/header.svg" width="100%" alt="Jared, computer engineering student. Click to visit my website."></picture></a>
+<a href="https://jareds-portfolio-website.vercel.app/"><picture><source media="(max-width: 600px)" srcset=".github/readme/title-mobile.svg"><img src=".github/readme/title.svg" width="100%" alt="Jared, computer engineering student. Click to visit my website."></picture></a>
 
 # 👋 Hi, I'm Jared
 
